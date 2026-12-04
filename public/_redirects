@@ -1,0 +1,2 @@
+/proxy/dev/*  https://workroo-dev-env-api.23jh68hqd51w4.ap-southeast-2.cs.amazonlightsail.com/api/v0.1/:splat  200
+/proxy/main/* https://mainapi.workroo.com/api/v0.1/:splat  200
