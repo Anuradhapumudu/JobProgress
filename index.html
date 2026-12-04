@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate icon" href="/favicon.png" type="image/png" />
+    <title>Workroo | Your Vehicle Service Progress</title>
+    <meta
+      name="description"
+      content="Follow your vehicle's service, see technician updates and inspection photos, and check its collection status with Workroo."
+    />
+    <meta name="author" content="Workroo" />
+
+    <meta property="og:title" content="Workroo | Your Vehicle Service Progress" />
+    <meta
+      property="og:description"
+      content="Your service, at a glance. Vehicle progress and updates from your workshop."
+    />
+    <meta property="og:type" content="website" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Workroo | Your Vehicle Service Progress" />
+    <meta
+      name="twitter:description"
+      content="Your service, at a glance. Vehicle progress and updates from your workshop."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    />
+    <!-- Google reCAPTCHA v3 (invisible, score-based) -->
+    <script src="https://www.google.com/recaptcha/api.js?render=6Lerf8gtAAAAACc2F009iBhd6YpfXkukphB4oXC9"></script>
+    <script>
+      try {
+        if (localStorage.getItem("theme") === "dark") {
+          document.documentElement.classList.add("dark");
+        }
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

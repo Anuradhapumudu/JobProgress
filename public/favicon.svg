@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="-30 -40 480 480" role="img" aria-label="Workroo">
+  <defs>
+    <linearGradient id="wr-g1" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2F55F5"/><stop offset="1" stop-color="#5B5BF7"/></linearGradient>
+    <linearGradient id="wr-g2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#4F56F6"/><stop offset="1" stop-color="#7C5CF2"/></linearGradient>
+    <path id="wr-o" fill-rule="evenodd" d="M0 -101 A102 101 0 1 1 0 101 A102 101 0 1 1 0 -101 Z M0 -50 A46 50 0 1 0 0 50 A46 50 0 1 0 0 -50 Z"/>
+    <path id="wr-r" fill-rule="evenodd" d="M1069 70H1156C1205 70 1229 100 1229 133C1229 163 1210 183 1185 191L1230 268H1168L1128 195H1123V268H1069ZM1123 116V158H1150C1163 158 1173 150 1173 137C1173 124 1163 116 1150 116Z"/>
+  </defs>
+  <path fill="url(#wr-g1)" d="M148 40H263L115 338H0Z"/>
+  <path fill="url(#wr-g2)" d="M306 0H423L274 297H158Z"/>
+</svg>
